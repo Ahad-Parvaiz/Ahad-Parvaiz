@@ -19,7 +19,7 @@
 Dedicated **Computer Science student** at **University of the Punjab** with a strong focus on  
 **Cybersecurity, Ethical Hacking & Red Teaming**.
 
-- 🏆 **Top 7% on TryHackMe**
+- 🏆 **Top 2% on TryHackMe**
 - 🚩 Active **CTF Player**
 - 🛡️ Skilled in **Offensive Security & Penetration Testing**
 - 🎯 Focused on **real-world attack simulation & defense**
