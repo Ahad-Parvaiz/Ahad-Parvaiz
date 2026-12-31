@@ -56,7 +56,7 @@ Dedicated **Computer Science student** at **University of the Punjab** with a st
 ---
 
 ## 🔒 MONEY MITRA NETWORK — Cyber Security Intern  
-📅 Mar 2026 – Apr 2026 | 📍 Remote (India)
+📅 Mar 2026 – Mar 2026 (1 month) | 📍 Remote (India)
 
 - Worked on **project-based cybersecurity tasks**
 - Gained exposure to **industry security workflows**
@@ -65,7 +65,7 @@ Dedicated **Computer Science student** at **University of the Punjab** with a st
 ---
 
 ## ☀️ PAKISTAN CAREER FAIR — Summer Intern  
-📅 Jun 2025 – Aug 2025 | 📍 Remote
+📅 Jun 2025 – Aug 2025 (3 months) | 📍 Remote
 
 - Completed **weekly technical & professional tasks**
 - Collaborated with interns across Pakistan
