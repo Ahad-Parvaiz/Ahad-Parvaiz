@@ -32,19 +32,12 @@ Dedicated **Computer Science student** at **University of the Punjab** with a st
 🏫 University of the Punjab  
 📊 CGPA: 3.01  
 
-📚 Coursework:
-- Programming Fundamentals  
-- Object-Oriented Programming  
-- Networking  
-- Information Security  
-- Database Systems  
-
 ---
 
 # 💼 EXPERIENCE
 
-## 👨‍🏫 CYBERSTER — Instructor & Team Member  
-📅 Jan 2026 – Present | 📍 Remote (Lahore)
+## 👨‍🏫 CYBERSTER — Cybersecurity Instructor 
+📅 Jan 2026 – June 2026 (6 months) | 📍 Remote (Lahore)
 
 - Delivering training in **Linux & Networking**
 - Conducting **hands-on cybersecurity labs**
@@ -54,7 +47,7 @@ Dedicated **Computer Science student** at **University of the Punjab** with a st
 ---
 
 ## 🛡️ TECH HIERARCHY — Penetration Tester Intern  
-📅 Mar 2026 – Apr 2026 | 📍 Remote
+📅 Mar 2026 – Mar 2026 (1 month) | 📍 Remote
 
 - Participated in structured **penetration testing training program**
 - Executed tasks to **identify & analyze vulnerabilities**
@@ -127,7 +120,6 @@ Dedicated **Computer Science student** at **University of the Punjab** with a st
 - Penetration Testing  
 - Ethical Hacking  
 - Vulnerability Scanning  
-- Bug Hunting (In Progress)  
 
 ## 🌐 Networking
 - TCP/IP Fundamentals  
@@ -138,6 +130,7 @@ Dedicated **Computer Science student** at **University of the Punjab** with a st
 
 # 📜 CERTIFICATIONS
 
+- Red Team Mastery: Advanced Offensive Security - Udemy (Aug 2025) 
 - Pre Security — TryHackMe (Feb 2026)  
 - Certified Phishing Prevention Specialist — Hack & Fix (Feb 2026)  
 - Cybersecurity & Ethical Hacking — Udemy (Feb 2026)  
@@ -170,7 +163,7 @@ Dedicated **Computer Science student** at **University of the Punjab** with a st
 # 🌐 CONNECT
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00ff00)](https://www.linkedin.com/in/ahadparvaiz/)  
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00ff00)](mailto:ahadparvaizofficial@gmail.com)  
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00ff00)](mailto:ahadparvaiz92@gmail.com)  
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff00)](https://github.com/Ahad-Parvaiz)
 ---
 
